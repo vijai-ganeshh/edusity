@@ -1,0 +1,163 @@
+.contact-section {
+  padding: 80px 142px;
+  background-color: #fff;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.contact-title {
+  color: #212EA0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.contact-subtitle {
+  color: #000;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 80px;
+}
+
+.contact-container {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+.contact-left {
+  flex: 1;
+}
+
+.message-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.message-header h2 {
+  color: #000;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.message-header img {
+  width: 30px;
+  height: 30px;
+}
+
+.contact-description {
+  color: #676767;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-item img {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.info-item span {
+  color: #676767;
+  font-size: 1rem;
+}
+
+.info-location {
+  align-items: flex-start;
+}
+
+.info-location img {
+  width: 25px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.location-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.location-text span {
+  color: #676767;
+  font-size: 1rem;
+}
+
+.contact-right {
+  flex: 1;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form label {
+  color: #676767;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  margin-top: 15px;
+}
+
+.contact-form label:first-child {
+  margin-top: 0;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  outline: none;
+  background-color: rgba(128, 149, 243, 0.15);
+  transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #212EA0;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.submit-btn {
+  margin-top: 20px;
+  padding: 15px 35px;
+  background-color: #212EA0;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #1a2380;
+}

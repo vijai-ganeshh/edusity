@@ -1,0 +1,74 @@
+.campus-section {
+  padding: 80px 142px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.campus-header {
+  margin-bottom: 60px;
+}
+
+.campus-title {
+  color: #212EA0;
+  font-size: 1.4rem;
+  font-weight: 600;
+  font-weight: 500;
+  margin-bottom: 0px;
+}
+
+.campus-subtitle {
+  color: #000;
+  font-size: 2.3rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.campus-gallery {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.gallery-item {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.campus-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 35px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #212EA0;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.campus-btn:hover {
+  background-color: #1a2380;
+}
+
+.btn-arrow {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0) invert(1);
+}

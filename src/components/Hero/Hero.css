@@ -61,5 +61,43 @@
 .hero .hero-content img {
   width : 21px;
   height: 14px;
+}
 
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .hero-content {
+    padding-top: 263px;
+  }
+
+  .hero .hero-content h2 {
+    font-size: 50px;
+  }
+
+  .hero .hero-content p {
+    font-size: 1rem;
+    padding: 11px;
+        margin: 12px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .hero-content {
+      padding: 268px 20px;
+  }
+
+  .hero .hero-content h2 {
+    font-size: 32px;
+  }
+
+  .hero .hero-content p {
+    padding: 4px 10px;
+        margin-top: 7px;
+        font-size: 17px;
+  }
+
+  .hero .hero-content button {
+    padding: 12px 28px;
+    font-size: 0.9rem;
+  }
 }

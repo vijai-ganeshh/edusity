@@ -55,3 +55,37 @@
 .footer-right p:hover {
   color: #212EA0;
 }
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .footer-section {
+    padding: 20px 50px 30px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .footer-section {
+    padding: 20px 20px 30px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .footer-left {
+    justify-content: center;
+  }
+
+  .footer-left p,
+  .footer-right p {
+    font-size: 0.9rem;
+  }
+
+  .footer-right {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

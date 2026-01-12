@@ -42,6 +42,7 @@
   object-fit: cover;
   display: block;
   transition: transform 0.3s ease;
+      margin-bottom: 12px;
 }
 
 .gallery-item:hover img {
@@ -71,4 +72,50 @@
   width: 20px;
   height: 20px;
   filter: brightness(0) invert(1);
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .campus-section {
+    padding: 60px 50px;
+  }
+
+  .campus-subtitle {
+    font-size: 2rem;
+  }
+
+  .campus-gallery {
+    gap: 15px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .campus-section {
+    padding: 40px 20px;
+  }
+
+  .campus-title {
+    font-size: 1rem;
+  }
+
+  .campus-subtitle {
+    font-size: 1.6rem;
+  }
+
+  .campus-gallery {
+            flex-direction: column;
+        gap: 15px;
+        width: 68%;
+        margin: 0 auto;
+  }
+
+  .gallery-item {
+    width: 100%;
+  }
+
+  .campus-btn {
+    padding: 12px 28px;
+    font-size: 0.9rem;
+  }
 }

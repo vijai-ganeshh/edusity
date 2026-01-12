@@ -5,15 +5,25 @@ import logo from "../../assets/edusitylogo.png";
 
 const Navbar = () => {
   const [sticky, setSticky] = useState(false);
+  const [mobileMenu, setMobileMenu] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
       setSticky(window.scrollY > 50);
     };
+    
 
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const toggleMenu = () => {
+    setMobileMenu(!mobileMenu);
+  };
+
+  const closeMenu = () => {
+    setMobileMenu(false);
+  };
 
   return (
     <nav className={`navbar ${sticky ? "dark-nav" : ""}`}>
@@ -21,8 +31,14 @@ const Navbar = () => {
         <img src={logo} alt="Edusity Logo" />
       </div>
 
-      <ul className="nav-menu">
-        <li>
+      <div className="hamburger" onClick={toggleMenu}>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul className={`nav-menu ${mobileMenu ? "mobile-menu-active" : ""}`}>
+        <li onClick={closeMenu}>
           <Link 
             to="hero" 
             smooth={true} 
@@ -34,7 +50,7 @@ const Navbar = () => {
             Home
           </Link>
         </li>
-        <li>
+        <li onClick={closeMenu}>
           <Link 
             to="program" 
             smooth={true} 
@@ -46,7 +62,7 @@ const Navbar = () => {
             Program
           </Link>
         </li>
-        <li>
+        <li onClick={closeMenu}>
           <Link 
             to="about" 
             smooth={true} 
@@ -58,7 +74,7 @@ const Navbar = () => {
             About us
           </Link>
         </li>
-        <li>
+        <li onClick={closeMenu}>
           <Link 
             to="campus" 
             smooth={true} 
@@ -70,7 +86,7 @@ const Navbar = () => {
             Campus
           </Link>
         </li>
-        <li>
+        <li onClick={closeMenu}>
           <Link 
             to="testimonials" 
             smooth={true} 
@@ -82,7 +98,7 @@ const Navbar = () => {
             Testimonials
           </Link>
         </li>
-        <li>
+        <li onClick={closeMenu}>
           <Link 
             to="contact" 
             smooth={true} 

@@ -112,7 +112,7 @@
 
 .contact-form label {
   color: #676767;
-  font-size: 0.95rem;
+  font-size: 1.95rem;
   font-weight: 600;
   margin-bottom: 8px;
   margin-top: 15px;
@@ -160,4 +160,67 @@
 
 .submit-btn:hover {
   background-color: #1a2380;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .contact-section {
+    padding: 60px 50px;
+  }
+
+  .contact-subtitle {
+    font-size: 2rem;
+    margin-bottom: 60px;
+  }
+
+  .contact-container {
+    gap: 50px;
+  }
+
+  .message-header h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 40px 20px;
+    margin:0 auto;
+  }
+
+  .contact-title {
+    margin:0 auto;
+    font-size: 1rem;
+  }
+
+  .contact-subtitle {
+    font-size: 1.6rem;
+    margin-bottom: 40px auto;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    gap: 30px;
+    margin:0 auto;
+  }
+
+  .message-header h2 {
+    font-size: 1.3rem;
+  }
+
+  .contact-description {
+    font-size: 0.9rem;
+    margin:0 auto;
+  }
+
+  .info-item span,
+  .location-text span {
+    font-size: 0.9rem;
+  }
+
+  .submit-btn {
+    width: 100%;
+    text-align: center;
+  }
 }

@@ -1,21 +1,22 @@
 .navbar {
-  position: fixed;
-  top: -37px;
+    position: fixed;
+  top: 0;
   left: 0;
   width: 100%;
+  height: 67px;
+  padding: 10px 80px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 5px 142px;
-  background: transparent;
+  box-sizing: border-box;
   z-index: 1000;
-  transition: all 0.3s ease;
 
 
 }
 
+
 .navbar.dark-nav {
-  background: hsla(233, 48%, 42%, 0.74);
+  background: #4c5390;
  
   
   transition: all 0.3s ease;
